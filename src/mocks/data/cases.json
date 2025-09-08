@@ -1,0 +1,22 @@
+[
+  {
+    "id": "case-1001",
+    "candidate_id": "cand-001",
+    "state": "Intake",
+    "sla_due_at": "2025-09-09T16:00:00Z",
+    "priority": "Med",
+    "owner": "aksh",
+    "created_at": "2025-09-05T10:00:00Z",
+    "updated_at": "2025-09-05T10:00:00Z"
+  },
+  {
+    "id": "case-1002",
+    "candidate_id": "cand-002",
+    "state": "Qualifying",
+    "sla_due_at": "2025-09-10T16:00:00Z",
+    "priority": "High",
+    "owner": "benchsales1",
+    "created_at": "2025-09-04T10:00:00Z",
+    "updated_at": "2025-09-05T11:00:00Z"
+  }
+]
